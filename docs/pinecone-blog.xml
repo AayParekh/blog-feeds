@@ -1,0 +1,71 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss version="2.0">
+  <channel>
+    <title>Pinecone Blog</title>
+    <link>https://www.pinecone.io/learn/</link>
+    <description>Unofficial feed for https://www.pinecone.io/learn/</description>
+    <item>
+      <title>Why your pgvector filter returns fewer rows</title>
+      <link>https://www.pinecone.io/learn/pgvector-filter-fewer-rows</link>
+      <guid>https://www.pinecone.io/learn/pgvector-filter-fewer-rows</guid>
+      <description>A pgvector HNSW search with a WHERE filter can return fewer rows than you asked for, while pg_pinecone won't. The difference: pgvector filters after the search, whereas pg_pinecone filters during it.</description>
+      <pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Chunking Strategies for LLM Applications</title>
+      <link>https://www.pinecone.io/learn/chunking-strategies</link>
+      <guid>https://www.pinecone.io/learn/chunking-strategies</guid>
+      <description>In the context of building LLM-related applications, chunking is the process of breaking down large pieces of text into smaller segments. It’s an essential technique that helps optimize the relevance of the content we get back from a vector database once we use the LLM to embed content. In this blog post, we’ll explore if and how it helps improve efficiency and accuracy in LLM-related applications.</description>
+      <pubDate>Thu, 22 Oct 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How to add hybrid search to a Postgres app with Pinecone in 2026</title>
+      <link>https://www.pinecone.io/learn/hybrid-search-postgres-pinecone</link>
+      <guid>https://www.pinecone.io/learn/hybrid-search-postgres-pinecone</guid>
+      <description>Add hybrid search to a Postgres app with Pinecone: full-text and vector search in one index, Postgres as the source of truth. Built around a snack shop example.</description>
+      <pubDate>Fri, 25 Sep 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Introducing the Pinecone Documents API</title>
+      <link>https://www.pinecone.io/learn/pinecone-documents-api</link>
+      <guid>https://www.pinecone.io/learn/pinecone-documents-api</guid>
+      <description>Pinecone's new Documents API models text, dense, and sparse fields in one schema. See what's new, what's changing, and how to migrate with the Python SDK.</description>
+      <pubDate>Wed, 09 Sep 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>What Indexing Algorithms Does Pinecone Use?</title>
+      <link>https://www.pinecone.io/learn/pinecone-indexing-algorithms</link>
+      <guid>https://www.pinecone.io/learn/pinecone-indexing-algorithms</guid>
+      <description>How Pinecone indexes vectors: the algorithms it uses (RaBitQ, PQFS, and IVF), how it selects one per slab automatically by size, and why it doesn't use graph-based indexes like HNSW.</description>
+      <pubDate>Sun, 14 Jun 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Searching for Birds with Pinecone Full-Text Search</title>
+      <link>https://www.pinecone.io/learn/searching-for-birds-pinecone-full-text-search</link>
+      <guid>https://www.pinecone.io/learn/searching-for-birds-pinecone-full-text-search</guid>
+      <description>Learn how Pinecone full-text search uses BM25 scoring and Lucene syntax for exact match, boolean, and phrase queries — and how to combine it with vector search.</description>
+      <pubDate>Mon, 11 May 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How a Knowledge Engine Works: From Artifacts to Agent-Ready Answers</title>
+      <link>https://www.pinecone.io/learn/how-knowledge-engines-work</link>
+      <guid>https://www.pinecone.io/learn/how-knowledge-engines-work</guid>
+      <description>A knowledge engine is the data infrastructure category that lets agents query trusted, compiled knowledge instead of brute-forcing retrieval over raw data. How one is built, how agents query it, and how it compares to RAG, vector databases, and semantic layers.</description>
+      <pubDate>Thu, 07 May 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Skills and MCP and CLI, oh my!</title>
+      <link>https://www.pinecone.io/learn/skills-mcp-cli-plugins-oh-my</link>
+      <guid>https://www.pinecone.io/learn/skills-mcp-cli-plugins-oh-my</guid>
+      <description>Coding agents can be extended seven ways, from MCP servers and CLIs to hooks, subagents, and Agent Skills. What each one does and when to use it.</description>
+      <pubDate>Wed, 22 Apr 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Multi-domain RAG in n8n: why one knowledge base is not enough</title>
+      <link>https://www.pinecone.io/learn/n8n-multi-domain-rag-knowledge-base</link>
+      <guid>https://www.pinecone.io/learn/n8n-multi-domain-rag-knowledge-base</guid>
+      <description>Learn how to build a multi-domain RAG workflow in n8n using Pinecone Assistants. Route queries to domain-specific knowledge bases to improve retrieval accuracy, simplify debugging, and scale without complexity.</description>
+      <pubDate>Fri, 27 Mar 2026 12:00:00 +0000</pubDate>
+    </item>
+  </channel>
+</rss>
