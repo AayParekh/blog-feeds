@@ -1,6 +1,6 @@
 # blog-feeds
 
-RSS feeds for Scale Labs Blog and Chroma Research.
+RSS feeds for Scale Labs Blog, Chroma Research, and Pinecone Blog.
 
 ## Check it locally
 
@@ -16,6 +16,7 @@ You should see a post count for each site. Open `docs/*.xml` and check titles an
 4. Paste into Feedly (replace USERNAME):
    - `https://USERNAME.github.io/blog-feeds/scale-labs.xml`
    - `https://USERNAME.github.io/blog-feeds/chroma-research.xml`
+   - `https://USERNAME.github.io/blog-feeds/pinecone-blog.xml`
 
 ## Notes
 
