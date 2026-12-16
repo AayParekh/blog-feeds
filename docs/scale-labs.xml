@@ -5,6 +5,13 @@
     <link>https://labs.scale.com/blog</link>
     <description>Unofficial feed for https://labs.scale.com/blog</description>
     <item>
+      <title>Agentic Robotics: Can frontier models drive a real robot?</title>
+      <link>https://labs.scale.com/blog/agentic-robotics-can-frontier-models-drive-a-real-robot</link>
+      <guid>https://labs.scale.com/blog/agentic-robotics-can-frontier-models-drive-a-real-robot</guid>
+      <description>Recent work [1, 2] has demonstrated that frontier vision-language models can directly control robots without task-specific policy training, opening up n...</description>
+      <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>cmx: SOTA Lossless Compression with Per-File Models, from Text Files to LLM Fine-Tunes, Built for Under $500 with Claude Opus</title>
       <link>https://labs.scale.com/blog/cmx-lossless-compression</link>
       <guid>https://labs.scale.com/blog/cmx-lossless-compression</guid>
@@ -138,13 +145,6 @@ DistressBench measures whethe...</description>
       <guid>https://labs.scale.com/blog/can-robots-learn-from-watching-us</guid>
       <description>Human demonstrations allow for diverse data collection in the real world, but pose a difficult learning problem due to the large embodiment gap between...</description>
       <pubDate>Thu, 13 Aug 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>TERMINAL-BENCH 3.0: Harder Tasks for Better Agents</title>
-      <link>https://labs.scale.com/blog/terminal-bench-harder-tasks-for-better-agents</link>
-      <guid>https://labs.scale.com/blog/terminal-bench-harder-tasks-for-better-agents</guid>
-      <description>TERMINAL-BENCH 3.0 is now live with broader coverage, harder tasks, and frontier tracking. Scale contributed the most tasks of any single organization i...</description>
-      <pubDate>Thu, 23 Jul 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
