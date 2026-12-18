@@ -5,6 +5,20 @@
     <link>https://www.pinecone.io/learn/</link>
     <description>Unofficial feed for https://www.pinecone.io/learn/</description>
     <item>
+      <title>How to build semantic code search for coding agents</title>
+      <link>https://www.pinecone.io/learn/code-search</link>
+      <guid>https://www.pinecone.io/learn/code-search</guid>
+      <description>Chunk code along its syntax tree, embed each function, and keep BM25 for exact names. One Pinecone index finds code by name and by behavior.</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How to build e-commerce product search with hybrid search</title>
+      <link>https://www.pinecone.io/learn/product-search</link>
+      <guid>https://www.pinecone.io/learn/product-search</guid>
+      <description>Combine BM25 keyword search and semantic search in one Pinecone index, merge with reciprocal rank fusion and rerank. SKU, brand and typo queries all work.</description>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Why your pgvector filter returns fewer rows</title>
       <link>https://www.pinecone.io/learn/pgvector-filter-fewer-rows</link>
       <guid>https://www.pinecone.io/learn/pgvector-filter-fewer-rows</guid>
@@ -52,20 +66,6 @@
       <guid>https://www.pinecone.io/learn/how-knowledge-engines-work</guid>
       <description>A knowledge engine is the data infrastructure category that lets agents query trusted, compiled knowledge instead of brute-forcing retrieval over raw data. How one is built, how agents query it, and how it compares to RAG, vector databases, and semantic layers.</description>
       <pubDate>Thu, 07 May 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Skills and MCP and CLI, oh my!</title>
-      <link>https://www.pinecone.io/learn/skills-mcp-cli-plugins-oh-my</link>
-      <guid>https://www.pinecone.io/learn/skills-mcp-cli-plugins-oh-my</guid>
-      <description>Coding agents can be extended seven ways, from MCP servers and CLIs to hooks, subagents, and Agent Skills. What each one does and when to use it.</description>
-      <pubDate>Wed, 22 Apr 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Multi-domain RAG in n8n: why one knowledge base is not enough</title>
-      <link>https://www.pinecone.io/learn/n8n-multi-domain-rag-knowledge-base</link>
-      <guid>https://www.pinecone.io/learn/n8n-multi-domain-rag-knowledge-base</guid>
-      <description>Learn how to build a multi-domain RAG workflow in n8n using Pinecone Assistants. Route queries to domain-specific knowledge bases to improve retrieval accuracy, simplify debugging, and scale without complexity.</description>
-      <pubDate>Fri, 27 Mar 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
