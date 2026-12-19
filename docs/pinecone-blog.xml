@@ -5,14 +5,14 @@
     <link>https://www.pinecone.io/learn/</link>
     <description>Unofficial feed for https://www.pinecone.io/learn/</description>
     <item>
-      <title>How to build semantic code search for coding agents</title>
+      <title>How to build semantic code search for agents</title>
       <link>https://www.pinecone.io/learn/code-search</link>
       <guid>https://www.pinecone.io/learn/code-search</guid>
       <description>Chunk code along its syntax tree, embed each function, and keep BM25 for exact names. One Pinecone index finds code by name and by behavior.</description>
       <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>How to build e-commerce product search with hybrid search</title>
+      <title>How to build hybrid product search for e-commerce</title>
       <link>https://www.pinecone.io/learn/product-search</link>
       <guid>https://www.pinecone.io/learn/product-search</guid>
       <description>Combine BM25 keyword search and semantic search in one Pinecone index, merge with reciprocal rank fusion and rerank. SKU, brand and typo queries all work.</description>
