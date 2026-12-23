@@ -5,6 +5,34 @@
     <link>https://www.pinecone.io/learn/</link>
     <description>Unofficial feed for https://www.pinecone.io/learn/</description>
     <item>
+      <title>How to enforce tenant isolation in an AI agent</title>
+      <link>https://www.pinecone.io/learn/ai-agent-tenant-isolation</link>
+      <guid>https://www.pinecone.io/learn/ai-agent-tenant-isolation</guid>
+      <description>Tenant isolation keeps an AI agent from showing one customer's data to another. Bind its search tool to the signed-in customer and give each one a namespace.</description>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How to build a RAG chatbot for your company docs</title>
+      <link>https://www.pinecone.io/learn/rag-chatbot-company-docs</link>
+      <guid>https://www.pinecone.io/learn/rag-chatbot-company-docs</guid>
+      <description>A RAG chatbot answers from your docs only when search finds the right page. On 642 test questions, Pinecone search by meaning beat Postgres full-text search.</description>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>How to build AI agent memory with Pinecone</title>
+      <link>https://www.pinecone.io/learn/ai-agent-memory</link>
+      <guid>https://www.pinecone.io/learn/ai-agent-memory</guid>
+      <description>Agent memory lets an AI agent recall what a customer said in past sessions. Store each customer's messages in a Pinecone namespace and recall them by meaning.</description>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Why pgvector gets slow as your table grows</title>
+      <link>https://www.pinecone.io/learn/pgvector-slow-large-tables</link>
+      <guid>https://www.pinecone.io/learn/pgvector-slow-large-tables</guid>
+      <description>A pgvector HNSW index must stay in memory to be fast. It grows with every row. Switch to pg_pinecone's much smaller index without changing your SQL.</description>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>How to build semantic code search for agents</title>
       <link>https://www.pinecone.io/learn/code-search</link>
       <guid>https://www.pinecone.io/learn/code-search</guid>
@@ -47,25 +75,11 @@
       <pubDate>Wed, 09 Sep 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
-      <title>What Indexing Algorithms Does Pinecone Use?</title>
-      <link>https://www.pinecone.io/learn/pinecone-indexing-algorithms</link>
-      <guid>https://www.pinecone.io/learn/pinecone-indexing-algorithms</guid>
-      <description>How Pinecone indexes vectors: the algorithms it uses (RaBitQ, PQFS, and IVF), how it selects one per slab automatically by size, and why it doesn't use graph-based indexes like HNSW.</description>
-      <pubDate>Sun, 14 Jun 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
       <title>Searching for Birds with Pinecone Full-Text Search</title>
       <link>https://www.pinecone.io/learn/searching-for-birds-pinecone-full-text-search</link>
       <guid>https://www.pinecone.io/learn/searching-for-birds-pinecone-full-text-search</guid>
       <description>Learn how Pinecone full-text search uses BM25 scoring and Lucene syntax for exact match, boolean, and phrase queries — and how to combine it with vector search.</description>
       <pubDate>Mon, 11 May 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How a Knowledge Engine Works: From Artifacts to Agent-Ready Answers</title>
-      <link>https://www.pinecone.io/learn/how-knowledge-engines-work</link>
-      <guid>https://www.pinecone.io/learn/how-knowledge-engines-work</guid>
-      <description>A knowledge engine is the data infrastructure category that lets agents query trusted, compiled knowledge instead of brute-forcing retrieval over raw data. How one is built, how agents query it, and how it compares to RAG, vector databases, and semantic layers.</description>
-      <pubDate>Thu, 07 May 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

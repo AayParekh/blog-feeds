@@ -5,10 +5,25 @@
     <link>https://labs.scale.com/blog</link>
     <description>Unofficial feed for https://labs.scale.com/blog</description>
     <item>
+      <title>Introducing Agentic Co: Evaluating AI Agents for Real-World Enterprise Deployment</title>
+      <link>https://labs.scale.com/blog/agentic-co</link>
+      <guid>https://labs.scale.com/blog/agentic-co</guid>
+      <description>The majority of today’s enterprise benchmarks are built from synthetic workspaces. But is that truly reflective of real life?
+Real enterprise work is no...</description>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Introducing PSI Bench: Can AI Survive Real Life (Without Inviting Your Ex)?</title>
       <link>https://labs.scale.com/blog/psi-bench</link>
       <guid>https://labs.scale.com/blog/psi-bench</guid>
       <description>Today we're releasing PSI Bench, the Personal Superintelligence Benchmark, which evaluates AI assistants on long-running personal tasks inside working r...</description>
+      <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Agentic Experimentation for Customer Lifecycle Management</title>
+      <link>https://labs.scale.com/blog/enterprise-guide-to-agentic-clm</link>
+      <guid>https://labs.scale.com/blog/enterprise-guide-to-agentic-clm</guid>
+      <description>AI agents test many customer offers in parallel, causal methods measure true uplift, and humans approve what ships. A governed approach to CLM</description>
       <pubDate>Thu, 17 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
@@ -131,20 +146,6 @@ DistressBench measures whethe...</description>
       <guid>https://labs.scale.com/blog/ready</guid>
       <description>Today we're introducing READY (Reliable Enterprise Agent Deployment), a suite of industry-specific benchmarks that measure agents the way enterprises ac...</description>
       <pubDate>Thu, 03 Sep 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Who Grades the Graders? Rethinking Verifier Design for Computer Use Agents</title>
-      <link>https://labs.scale.com/blog/verifier-design-for-cua</link>
-      <guid>https://labs.scale.com/blog/verifier-design-for-cua</guid>
-      <description>As Computer Use Agents (CUA) take on complex professional tasks like processing emails, creating spreadsheets, drawing 3D diagrams, and drafting financi...</description>
-      <pubDate>Wed, 02 Sep 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>To Jev or Not to Jev: When to Use System-1 Decision Models as LLM Judges</title>
-      <link>https://labs.scale.com/blog/to-jev-or-not-to-jev</link>
-      <guid>https://labs.scale.com/blog/to-jev-or-not-to-jev</guid>
-      <description>In September 2026, TypeSafe released Jev, a System-1 decision model that answers typed questions with calibrated probabilities in a single pass, without...</description>
-      <pubDate>Tue, 01 Sep 2026 12:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
