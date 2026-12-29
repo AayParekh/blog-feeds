@@ -5,6 +5,13 @@
     <link>https://www.pinecone.io/learn/</link>
     <description>Unofficial feed for https://www.pinecone.io/learn/</description>
     <item>
+      <title>How to build AI agent memory with Pinecone</title>
+      <link>https://www.pinecone.io/learn/ai-agent-memory</link>
+      <guid>https://www.pinecone.io/learn/ai-agent-memory</guid>
+      <description>Agent memory lets an AI agent recall what a customer said in past sessions. Store each customer's messages in a Pinecone namespace and recall them by meaning.</description>
+      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>How to enforce tenant isolation in an AI agent</title>
       <link>https://www.pinecone.io/learn/ai-agent-tenant-isolation</link>
       <guid>https://www.pinecone.io/learn/ai-agent-tenant-isolation</guid>
@@ -16,13 +23,6 @@
       <link>https://www.pinecone.io/learn/rag-chatbot-company-docs</link>
       <guid>https://www.pinecone.io/learn/rag-chatbot-company-docs</guid>
       <description>A RAG chatbot answers from your docs only when search finds the right page. On 642 test questions, Pinecone search by meaning beat Postgres full-text search.</description>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>How to build AI agent memory with Pinecone</title>
-      <link>https://www.pinecone.io/learn/ai-agent-memory</link>
-      <guid>https://www.pinecone.io/learn/ai-agent-memory</guid>
-      <description>Agent memory lets an AI agent recall what a customer said in past sessions. Store each customer's messages in a Pinecone namespace and recall them by meaning.</description>
       <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
     </item>
     <item>
